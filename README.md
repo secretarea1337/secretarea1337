@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning : CyberSecurity, AI automation, AI Agents<br>💬 Ask me about : IT, CS, 3D<br>👨‍💻 All of my projects are available at : https://nexa1337vcard.vercel.app/<br>📫 How to reach me : support@secretarea.app
+🌱 I’m currently learning : CyberSecurity, AI automation, AI Agents<br>💬 Ask me about : IT, CS, 3D<br>👨‍💻 All of my projects are available at : https://atlasvcard.vercel.app<br>📫 How to reach me : support@secretarea.app
 
 
 ## 🌐 Socials:

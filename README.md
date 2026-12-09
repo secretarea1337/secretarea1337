@@ -328,10 +328,10 @@ Learning how digital infrastructure works behind the scenes.
 <div align="center">
 
 <a href="https://github.com/secretarea1337/secretarea">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=secretarea1337&repo=secretarea&theme=midnight-purple&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB&icon_color=B98AFF" width="49%" alt="SecretArea Repository">
+  <img src="./profile/pin-secretarea.svg" width="49%" alt="SecretArea Repository">
 </a>
 <a href="https://github.com/secretarea1337/secretarea-desktop">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=secretarea1337&repo=secretarea-desktop&theme=midnight-purple&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB&icon_color=B98AFF" width="49%" alt="SecretArea Desktop Repository">
+  <img src="./profile/pin-secretarea-desktop.svg" width="49%" alt="SecretArea Desktop Repository">
 </a>
 
 </div>
@@ -387,9 +387,9 @@ A desktop application developed as part of the SecretArea ecosystem.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=secretarea1337&show_icons=true&hide_border=true&bg_color=090B18&title_color=A970FF&icon_color=B98AFF&text_color=E5E7EB&include_all_commits=true" width="49%" alt="GitHub Statistics">
+<img src="./profile/stats.svg" width="49%" alt="GitHub Statistics">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=secretarea1337&layout=compact&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB&langs_count=8" width="49%" alt="Top Languages">
+<img src="./profile/top-langs.svg" width="49%" alt="Top Languages">
 
 <br><br>
 
@@ -403,7 +403,7 @@ A desktop application developed as part of the SecretArea ecosystem.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=secretarea1337&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub Profile Trophies">
+<img src="./profile/trophy.svg" width="100%" alt="GitHub Profile Trophies">
 
 </div>
 

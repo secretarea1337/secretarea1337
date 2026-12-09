@@ -1,3 +1,4 @@
+
 name: Update GitHub Profile Cards
 
 on:
@@ -20,6 +21,9 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v4
 
+      - name: Prepare profile directory
+        run: mkdir -p profile
+
       - name: Generate GitHub statistics
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -27,6 +31,7 @@ jobs:
           options: username=secretarea1337&show_icons=true&include_all_commits=true&hide_border=true&bg_color=090B18&title_color=A970FF&icon_color=B98AFF&text_color=E5E7EB
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate top languages
         uses: stats-organization/github-readme-stats-action@v2
@@ -35,6 +40,7 @@ jobs:
           options: username=secretarea1337&layout=compact&langs_count=8&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate SecretArea repository card
         uses: stats-organization/github-readme-stats-action@v2
@@ -43,6 +49,7 @@ jobs:
           options: username=secretarea1337&repo=secretarea&theme=midnight-purple&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB&icon_color=B98AFF
           path: profile/pin-secretarea.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate SecretArea Desktop repository card
         uses: stats-organization/github-readme-stats-action@v2
@@ -51,6 +58,7 @@ jobs:
           options: username=secretarea1337&repo=secretarea-desktop&theme=midnight-purple&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB&icon_color=B98AFF
           path: profile/pin-secretarea-desktop.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate GitHub trophies
         uses: ryo-ma/github-profile-trophy@master
@@ -60,10 +68,26 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           theme: discord
 
+      - name: Verify generated files
+        run: |
+          echo "Generated profile cards:"
+          ls -lah profile/
+          test -s profile/stats.svg
+          test -s profile/top-langs.svg
+          test -s profile/pin-secretarea.svg
+          test -s profile/pin-secretarea-desktop.svg
+          test -s profile/trophy.svg
+
       - name: Commit generated profile cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "chore: update GitHub profile cards" || exit 0
-          git push
+
+          git add profile/
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update GitHub profile cards"
+            git push
+          fi

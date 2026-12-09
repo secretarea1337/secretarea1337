@@ -1,24 +1,173 @@
-# 💫 About Me:
-🌱 I’m currently learning : CyberSecurity, AI automation, AI Agents<br>💬 Ask me about : IT, CS, 3D<br>👨‍💻 All of my projects are available at : https://atlasvcard.vercel.app<br>📫 How to reach me : support@secretarea.site
 
+<div align="center">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/pygmDWFAHK) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/SecretArea1337)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090B18,40:30105C,75:7028C9,100:B98AFF&text=WOLF.exe&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=TECHNOLOGY%20%7C%20CREATIVITY%20%7C%20INNOVATION&descAlignY=60&descSize=16" width="100%" alt="WOLF.exe"/>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=secretarea1337&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=secretarea1337&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=secretarea1337&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=B98AFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe;Technology+is+my+passion;Exploring+AI+and+intelligent+systems;Building+the+SecretArea+ecosystem;Learn.+Explore.+Build.+Repeat." alt="Typing animation"/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=secretarea1337&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![SecretArea](https://img.shields.io/badge/SECRETAREA-WEBSITE-7000FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://secretarea.site)
+[![Desktop](https://img.shields.io/badge/SECRETAREA-DESKTOP-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/secretarea1337/secretarea-desktop)
+[![Open Source](https://img.shields.io/badge/OPEN_SOURCE-B98AFF?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/secretarea1337)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=secretarea1337&style=for-the-badge&color=7028C9&label=PROFILE+VISITORS)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=secretarea1337&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+## ⚡ THE MINDSET
+
+### LEARN → EXPLORE → EXPERIMENT → BUILD → REPEAT
+
+*Not defined by a title. Driven by curiosity.*
+
+![Curiosity](https://img.shields.io/badge/CURIOSITY-ON-B98AFF?style=flat-square)
+![Creativity](https://img.shields.io/badge/CREATIVITY-ON-7028C9?style=flat-square)
+![Innovation](https://img.shields.io/badge/INNOVATION-ALWAYS-FFC000?style=flat-square)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🧬 TECHNOLOGY UNIVERSE
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" alt="HTML5"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="44" alt="CSS3"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="44" alt="JavaScript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="44" alt="PHP"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="44" alt="Laravel"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="44" alt="MySQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="44" alt="TypeScript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="44" alt="React"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/electron/electron-original.svg" width="44" alt="Electron"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="44" alt="Vite"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="44" alt="Node.js"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" alt="Python"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="44" alt="Linux"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="44" alt="Docker"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" alt="Git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="44" alt="GitHub"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="44" alt="Arduino"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="44" alt="Raspberry Pi"/>
+
+<br/><br/>
+
+| AREA | TECHNOLOGIES & INTERESTS |
+|:---:|:---|
+| 🌐 **Web Development** | HTML · CSS · JavaScript · PHP · Laravel · MySQL |
+| 💻 **Applications** | TypeScript · React · Electron · Vite · Node.js |
+| 🔐 **Cybersecurity & Networking** | Linux · Windows · Networking · Security Fundamentals |
+| 🤖 **AI & Automation** | AI Agents · Chatbots · n8n · LLM Workflows |
+| ⚙️ **IoT & Robotics** | Arduino · Raspberry Pi · Smart Systems |
+| 🖥️ **Infrastructure** | Docker · Self-Hosting · Virtualization · Git |
+
+<sub>A mix of technologies I use, explore, and continue learning.</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🚀 THE SECRETAREA ECOSYSTEM
+
+### One vision. Multiple ways to explore technology.
+
+<br/>
+
+[![Visit Website](https://img.shields.io/badge/EXPLORE-SECRETAREA_WEBSITE-7000FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://secretarea.site)
+
+[![Website Source](https://img.shields.io/badge/VIEW-WEBSITE_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/secretarea1337/secretarea)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=7028C9" width="75%" alt="Divider"/>
+
+### 🖥️ SECRETAREA DESKTOP
+
+**Your desktop experience. Your platform. Your choice.**
+
+A cross-platform desktop application built for Windows, Linux and macOS.
+
+<br/>
+
+[![Windows](https://img.shields.io/badge/WINDOWS-SUPPORTED-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.secretarea.site/desktop)
+[![Linux](https://img.shields.io/badge/LINUX-SUPPORTED-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.secretarea.site/desktop)
+[![macOS](https://img.shields.io/badge/macOS-SUPPORTED-999999?style=for-the-badge&logo=apple&logoColor=white)](https://www.secretarea.site/desktop)
+
+<br/><br/>
+
+[![Official Download](https://img.shields.io/badge/DOWNLOAD-OFFICIAL_DESKTOP_PAGE-7028C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.secretarea.site/desktop)
+
+[![Latest Releases](https://img.shields.io/badge/GET-LATEST_GITHUB_RELEASE-FFC000?style=for-the-badge&logo=github&logoColor=black)](https://github.com/secretarea1337/secretarea-desktop/releases)
+
+[![Desktop Source](https://img.shields.io/badge/EXPLORE-DESKTOP_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/secretarea1337/secretarea-desktop)
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GITHUB COMMAND CENTER
+
+### ⚡ GITHUB STATISTICS
+
+[![Followers](https://img.shields.io/github/followers/secretarea1337?style=for-the-badge&logo=github&label=FOLLOWERS&color=7028C9)](https://github.com/secretarea1337)
+[![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsecretarea1337&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=7028C9)](https://github.com/secretarea1337?tab=repositories)
+[![Stars](https://img.shields.io/github/stars/secretarea1337/secretarea?style=for-the-badge&label=SECRETAREA%20STARS&color=FFC000)](https://github.com/secretarea1337/secretarea)
+
+<br/>
+
+### 🏆 GITHUB TROPHIES
+
+[![GitHub Profile](https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github)](https://github.com/secretarea1337)
+[![Repositories](https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-7028C9?style=for-the-badge&logo=github)](https://github.com/secretarea1337?tab=repositories)
+
+<br/>
+
+### 📈 CONTRIBUTION ACTIVITY
+
+[![Contribution Graph](https://img.shields.io/badge/VIEW-LIVE%20CONTRIBUTION%20GRAPH-7028C9?style=for-the-badge&logo=github)](https://github.com/secretarea1337)
+
+<br/>
+
+## 🐍 CONTRIBUTION MATRIX
+
+<img src="https://raw.githubusercontent.com/secretarea1337/secretarea1337/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+
+---
+
+<div align="center">
+
+## 🌐 CONNECT WITH ME
+
+[![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/pygmDWFAHK)
+[![Reddit](https://img.shields.io/badge/REDDIT-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/r/SecretAreaOfficial/)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/secretarea1337)
+
+<br/>
+
+[![Website](https://img.shields.io/badge/WEBSITE-7000FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://secretarea.site)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT_ME-B98AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:admin.secretarea1337@proton.me)
+
+<br/><br/>
+
+### INTERNET FOR EVERYONE.
+
+*Built with curiosity. Driven by passion.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:090B18,40:30105C,75:7028C9,100:B98AFF&section=footer" width="100%" alt="Footer"/>
+
+</div>

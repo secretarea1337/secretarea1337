@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B18,50:4C1D95,100:8B5CF6&height=230&section=header&text=WOLF.exe&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=Curiosity%20Driven.%20Technology%20Inspired.&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="WOLF.exe Header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B18,50:4C1D95,100:8B5CF6&height=230&section=header&text=WOLF1337&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=Curiosity%20Driven.%20Technology%20Inspired.&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="WOLF.exe Header">
 
 <br>
 
@@ -325,17 +325,6 @@ Learning how digital infrastructure works behind the scenes.
 
 ## <img src="https://img.shields.io/badge/05-PROJECTS_&_BUILDING-8B5CF6?style=for-the-badge&labelColor=090B18" alt="Projects and Things I'm Building">
 
-<div align="center">
-
-<a href="https://github.com/secretarea1337/secretarea">
-  <img src="./profile/pin-secretarea.svg" width="49%" alt="SecretArea Repository">
-</a>
-<a href="https://github.com/secretarea1337/secretarea-desktop">
-  <img src="./profile/pin-secretarea-desktop.svg" width="49%" alt="SecretArea Desktop Repository">
-</a>
-
-</div>
-
 ### 💜 SecretArea
 
 An evolving technology and gaming ecosystem built around the philosophy:
@@ -387,29 +376,13 @@ A desktop application developed as part of the SecretArea ecosystem.
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="49%" alt="GitHub Statistics">
-
-<img src="./profile/top-langs.svg" width="49%" alt="Top Languages">
-
-<br><br>
-
 <img src="https://streak-stats.demolab.com?user=secretarea1337&theme=midnight-purple&hide_border=true&background=090B18&ring=A970FF&fire=B98AFF&currStreakLabel=A970FF" width="70%" alt="GitHub Contribution Streak">
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/07-GITHUB_TROPHIES-8B5CF6?style=for-the-badge&labelColor=090B18" alt="GitHub Trophies">
-
-<div align="center">
-
-<img src="./profile/trophy.svg" width="100%" alt="GitHub Profile Trophies">
-
-</div>
-
----
-
-## <img src="https://img.shields.io/badge/08-CONTRIBUTION_JOURNEY-8B5CF6?style=for-the-badge&labelColor=090B18" alt="Contribution Journey">
+## <img src="https://img.shields.io/badge/07-CONTRIBUTION_JOURNEY-8B5CF6?style=for-the-badge&labelColor=090B18" alt="Contribution Journey">
 
 <div align="center">
 
@@ -419,7 +392,7 @@ A desktop application developed as part of the SecretArea ecosystem.
 
 ---
 
-## <img src="https://img.shields.io/badge/09-CONNECT-8B5CF6?style=for-the-badge&labelColor=090B18" alt="Find Me Around The Internet">
+## <img src="https://img.shields.io/badge/08-CONNECT-8B5CF6?style=for-the-badge&labelColor=090B18" alt="Find Me Around The Internet">
 
 <div align="center">
 

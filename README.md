@@ -1,4 +1,6 @@
 
+<a id="top"></a>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B18,50:4C1D95,100:8B5CF6&height=230&section=header&text=WOLF.exe&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=Curiosity%20Driven.%20Technology%20Inspired.&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="WOLF.exe Header">
@@ -182,33 +184,140 @@ Learning how digital infrastructure works behind the scenes.
 
 ## <img src="https://img.shields.io/badge/04-TECHNOLOGIES_&_TOOLS-8B5CF6?style=for-the-badge&labelColor=090B18" alt="Technologies and Tools">
 
-<div align="center">
-
 ### 🌐 Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql&theme=dark" alt="HTML, CSS, JavaScript, PHP, Laravel and MySQL">
+<div align="center">
 
-<br><br>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,react,vite,nodejs&theme=dark" alt="Web Development Technologies">
+
+</div>
+
+**Technologies:** HTML5 · CSS3 · JavaScript · PHP · Laravel · MySQL · React · Vite · Node.js
+
+**Development Areas:**
+- Frontend development and responsive interfaces.
+- Backend development and server-side programming.
+- Database design and management.
+- REST APIs and third-party integrations.
+- Modern web frameworks and development tools.
+- Website deployment and web hosting.
+- Authentication and application security fundamentals.
 
 ### 🖥️ Desktop & Application Development
 
-<img src="https://skillicons.dev/icons?i=ts,react,electron,vite,nodejs&theme=dark" alt="TypeScript, React, Electron, Vite and Node.js">
+<div align="center">
 
-<br><br>
+<img src="https://skillicons.dev/icons?i=ts,react,electron,vite,nodejs,androidstudio,kotlin,java&theme=dark" alt="Desktop and Application Development Technologies">
+
+</div>
+
+**Technologies:** TypeScript · React · Electron · Vite · Node.js · Android Studio · Kotlin · Java
+
+**Development Areas:**
+- Cross-platform desktop application development.
+- Electron application architecture.
+- Native and cross-platform mobile development concepts.
+- Desktop UI development and application interfaces.
+- System integration and native desktop APIs.
+- Application packaging and installer development.
+- Download managers and download engines.
+- Application update systems and release management.
+- Performance monitoring and hardware integration.
+- Windows, Linux, and macOS application environments.
 
 ### 🗄️ Systems & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,bash&theme=dark" alt="Linux, Windows, Docker, Git, GitHub and Bash">
+<div align="center">
 
-<br><br>
-
-### 🤖 AI, Automation & Exploration
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python">
-
-<br><br>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,windows,docker,git,github,bash,powershell&theme=dark" alt="Systems and Infrastructure Technologies">
 
 </div>
+
+**Technologies:** Linux · Ubuntu · Debian · Windows · Docker · Git · GitHub · Bash · PowerShell
+
+**Infrastructure & System Tools:**
+- Linux and Windows environments.
+- Terminal and command-line tools.
+- Shell scripting and automation.
+- Virtual machines and virtualization.
+- Docker and container environments.
+- Self-hosting and server administration.
+- File systems, storage, and NAS concepts.
+- Development environments and system configuration.
+- Networking and infrastructure fundamentals.
+- Cloud deployment and hosting concepts.
+
+### 💻 Operating Systems & Platforms
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
+
+<img src="https://img.shields.io/badge/macOS-555555?style=for-the-badge&logo=apple&logoColor=white" alt="macOS">
+
+</div>
+
+**Platforms:** Windows · Linux · macOS
+
+### 🤖 AI, Automation & Programming
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,fastapi,flask&theme=dark" alt="AI and Programming Technologies">
+
+</div>
+
+**Technologies:** Python · TensorFlow · PyTorch · FastAPI · Flask · n8n
+
+**Exploration Areas:**
+- Artificial Intelligence and Machine Learning.
+- AI Agents and LLM integrations.
+- Large Language Model-powered applications.
+- Chatbots and intelligent applications.
+- Workflow automation with n8n.
+- API integrations and automation scripts.
+- AI-assisted development and experimentation.
+- Intelligent tools and automated workflows.
+
+### 🔌 Networking, Security & Hardware
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,windows,raspberrypi,arduino&theme=dark" alt="Networking, Security and Hardware Tools">
+
+</div>
+
+**Exploration Areas:**
+- TCP/IP and networking fundamentals.
+- DNS, HTTP, and HTTPS.
+- Cybersecurity and defensive security fundamentals.
+- Linux and Windows system administration.
+- Computer hardware and troubleshooting.
+- Raspberry Pi and microcontroller concepts.
+- IoT, sensors, and embedded systems.
+- Virtualization and home lab environments.
+- Network configuration and connectivity.
+
+### 🧰 Development Workflow & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,postman,docker,npm,bash,powershell&theme=dark" alt="Development Workflow Tools">
+
+</div>
+
+**Tools:** VS Code · Visual Studio · Git · GitHub · Postman · Docker · npm · Bash · PowerShell
+
+**Workflow Areas:**
+- Source control and version management.
+- GitHub repositories and collaboration.
+- API testing and debugging.
+- Dependency and package management.
+- Build systems and application bundling.
+- Continuous integration and automated builds.
+- Release management and deployment workflows.
 
 <sub>My technology interests go beyond this list. I'm continuously exploring new tools, frameworks, platforms, and technologies.</sub>
 
@@ -219,11 +328,10 @@ Learning how digital infrastructure works behind the scenes.
 <div align="center">
 
 <a href="https://github.com/secretarea1337/secretarea">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=secretarea1337&repo=secretarea&theme=midnight-purple&hide_border=true" alt="SecretArea Repository">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=secretarea1337&repo=secretarea&theme=midnight-purple&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB&icon_color=B98AFF" width="49%" alt="SecretArea Repository">
 </a>
-
 <a href="https://github.com/secretarea1337/secretarea-desktop">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=secretarea1337&repo=secretarea-desktop&theme=midnight-purple&hide_border=true" alt="SecretArea Desktop Repository">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=secretarea1337&repo=secretarea-desktop&theme=midnight-purple&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB&icon_color=B98AFF" width="49%" alt="SecretArea Desktop Repository">
 </a>
 
 </div>
@@ -242,6 +350,22 @@ An evolving technology and gaming ecosystem built around the philosophy:
 - SecretArea Desktop application.
 - Cross-platform development and experimentation.
 - Technology exploration and future possibilities.
+
+### 🖥️ SecretArea Desktop
+
+A desktop application developed as part of the SecretArea ecosystem.
+
+**Supported Operating Systems**
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/WINDOWS-SUPPORTED-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=090B18" alt="Windows Support">
+
+<img src="https://img.shields.io/badge/LINUX-SUPPORTED-FCC624?style=for-the-badge&logo=linux&logoColor=white&labelColor=090B18" alt="Linux Support">
+
+<img src="https://img.shields.io/badge/macOS-SUPPORTED-555555?style=for-the-badge&logo=apple&logoColor=white&labelColor=090B18" alt="macOS Support">
+
+</div>
 
 <div align="center">
 
@@ -263,13 +387,13 @@ An evolving technology and gaming ecosystem built around the philosophy:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=secretarea1337&show_icons=true&hide_border=true&bg_color=090B18&title_color=A970FF&icon_color=B98AFF&text_color=E5E7EB&include_all_commits=true" alt="GitHub Statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=secretarea1337&show_icons=true&hide_border=true&bg_color=090B18&title_color=A970FF&icon_color=B98AFF&text_color=E5E7EB&include_all_commits=true" width="49%" alt="GitHub Statistics">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=secretarea1337&layout=compact&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB" alt="Top Languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=secretarea1337&layout=compact&hide_border=true&bg_color=090B18&title_color=A970FF&text_color=E5E7EB&langs_count=8" width="49%" alt="Top Languages">
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=secretarea1337&theme=midnight-purple&hide_border=true&background=090B18&ring=A970FF&fire=B98AFF&currStreakLabel=A970FF" alt="GitHub Streak">
+<img src="https://streak-stats.demolab.com?user=secretarea1337&theme=midnight-purple&hide_border=true&background=090B18&ring=A970FF&fire=B98AFF&currStreakLabel=A970FF" width="70%" alt="GitHub Contribution Streak">
 
 </div>
 
@@ -279,7 +403,7 @@ An evolving technology and gaming ecosystem built around the philosophy:
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=secretarea1337&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub Trophies">
+<img src="https://github-profile-trophy.vercel.app/?username=secretarea1337&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub Profile Trophies">
 
 </div>
 
@@ -333,7 +457,7 @@ An evolving technology and gaming ecosystem built around the philosophy:
 
 <br>
 
-<a href="#">
+<a href="#top">
   <img src="https://img.shields.io/badge/BACK_TO_TOP-↑-8B5CF6?style=for-the-badge&labelColor=090B18" alt="Back to Top">
 </a>
 

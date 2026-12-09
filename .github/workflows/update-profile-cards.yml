@@ -78,16 +78,23 @@ jobs:
           test -s profile/pin-secretarea-desktop.svg
           test -s profile/trophy.svg
 
+     
       - name: Commit generated profile cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add profile/
+          echo "Checking generated files:"
+          ls -lah profile/
+
+          git add -f profile/*.svg
+
+          echo "Checking staged files:"
+          git status --short
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
             git commit -m "chore: update GitHub profile cards"
-            git push
+            git push origin HEAD:main
           fi

@@ -10,8 +10,8 @@ function sample(){const days=[];for(let i=370;i>=0;i--){const d=new Date(Date.no
 const mix=(a,b,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.slice(i,i+2),16)*(1-t)+parseInt(b.slice(i,i+2),16)*t).toString(16).padStart(2,'0')).join('');
 const A=C.accent;
 const themes={
- dark:{bg:'#0f0d09',br:'#2b2517',tx:'#fbf6e9',sub:'#a89c7e',s:['#1e1a11',mix('#0f0d09',A,.3),mix('#0f0d09',A,.55),mix('#0f0d09',A,.8),A]},
- light:{bg:'#fdf9ee',br:'#eadfc0',tx:'#1d1808',sub:'#75684a',s:['#f0e9d5',mix('#ffffff',A,.4),mix('#ffffff',A,.75),mix(A,'#000000',.15),mix(A,'#000000',.45)]}};
+ dark:{bg:mix('#0d0b12',A,.04),br:mix('#0d0b12',A,.25),tx:'#f7f3ff',sub:'#a79bbd',s:[mix('#0d0b12',A,.13),mix('#0d0b12',A,.38),mix('#0d0b12',A,.65),A,mix(A,'#ffffff',.3)]},
+ light:{bg:mix('#ffffff',A,.04),br:mix('#ffffff',A,.22),tx:'#1c0f2e',sub:'#6b5b85',s:[mix('#ffffff',A,.12),mix('#ffffff',A,.35),mix('#ffffff',A,.65),A,mix(A,'#000000',.35)]}};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const text=(x,y,s,size,fill,extra='')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" ${extra}>${esc(s)}</text>`;
 const rect=(x,y,w,h,fill,extra='')=>`<rect x="${+x.toFixed(1)}" y="${+y.toFixed(1)}" width="${+w.toFixed(1)}" height="${+h.toFixed(1)}" rx="${+Math.min(w*.18,10).toFixed(1)}" fill="${fill}" ${extra}/>`;
@@ -45,7 +45,7 @@ const cards={
   return card(t,630,380,b,'GitHub stats',true)},
  languages(t){let b=title(t,'languages','by size');const all=Object.entries(D.langs).sort((a,b)=>b[1]-a[1]).slice(0,5),sum=all.reduce((a,x)=>a+x[1],0);
   if(!sum)return card(t,630,380,b+text(315,200,'No public code yet',20,t.sub,'text-anchor="middle"'),'Languages');
-  const col=[A,t.tx,mix(A,'#d9480f',.7),t.sub,t.s[1]],cells=[];let acc=0,done=0;
+  const col=[A,t.tx,mix(A,'#ec4899',.8),t.sub,t.s[1]],cells=[];let acc=0,done=0;
   all.forEach(([,v],i)=>{acc+=v;const end=Math.round(acc/sum*100);while(done<end){cells.push(i);done++}});
   cells.forEach((l,i)=>b+=pop(.2+i*.025,rect(34+(i%10)*28,76+Math.floor(i/10)*28,23,23,col[l])));
   all.forEach(([n,v],i)=>b+=rect(350,96+i*44,18,18,col[i])+text(380,111+i*44,n,18,t.tx)+text(600,111+i*44,Math.round(v/sum*100)+'%',16,t.sub,'text-anchor="end"'));

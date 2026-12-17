@@ -1,0 +1,106 @@
+{
+ "username": "secretarea1337",
+ "name": [
+  "SECRET",
+  "AREA"
+ ],
+ "role": "Interior designer who has loved technology since childhood",
+ "focus": "Cybersecurity, AI and architectural visualisation",
+ "location": "Morocco",
+ "accent": "#F5B301",
+ "about": [
+  [
+   "now",
+   "building ATLAS, a digital agency that takes businesses online"
+  ],
+  [
+   "learning",
+   "cybersecurity and artificial intelligence"
+  ],
+  [
+   "design",
+   "sharpening my architecture and 3D visualisation skills"
+  ],
+  [
+   "shipped",
+   "SkilliQ, FikraLab and SecretArea"
+  ],
+  [
+   "XP era",
+   "init: curious kid exploring Windows XP and Vista at 12"
+  ]
+ ],
+ "stack": [
+  "Linux",
+  "Docker",
+  "VirtualBox",
+  "Packet Tracer",
+  "3ds Max",
+  "Revit",
+  "D5 Render",
+  "V-Ray",
+  "SketchUp",
+  "Blender",
+  "Unreal Engine",
+  "Full Stack",
+  "Android Studio",
+  "Cybersecurity",
+  "AI"
+ ],
+ "projects": [
+  {
+   "name": "SkilliQ",
+   "url": "https://skilliq-1337.vercel.app",
+   "text": [
+    "Ad-free, distraction-free learning with",
+    "YouTube courses and certificates."
+   ],
+   "tags": "Web, Windows, Linux, macOS, Android, iOS"
+  },
+  {
+   "name": "FikraLab",
+   "url": "https://fikralab.vercel.app",
+   "text": [
+    "A growing box of micro tools: resumes,",
+    "invoices, quotes, QR codes, PDF, images."
+   ],
+   "tags": "Web, Windows, Linux, macOS, Android, iOS"
+  },
+  {
+   "name": "SecretArea",
+   "url": "https://secretarea.vercel.app",
+   "text": [
+    "The internet’s useful content in one",
+    "place: game repacks, tools and more."
+   ],
+   "tags": "Web, Windows, Linux, macOS"
+  },
+  {
+   "name": "ATLAS",
+   "url": "https://www.atlas1337vcard.site",
+   "text": [
+    "Digital agency: websites, media buying",
+    "and more. The owner of these projects."
+   ],
+   "tags": "Agency, Web, Marketing"
+  }
+ ],
+ "links": [
+  [
+   "vCard",
+   "https://www.atlas1337vcard.site"
+  ],
+  [
+   "Discord",
+   "https://discord.com/invite/pygmDWFAHK"
+  ],
+  [
+   "Telegram",
+   "https://t.me/secretarea1337"
+  ],
+  [
+   "GitHub",
+   "https://github.com/secretarea1337"
+  ]
+ ]
+}
